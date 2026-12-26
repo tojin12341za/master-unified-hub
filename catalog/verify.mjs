@@ -9,6 +9,7 @@ const root = join(__dirname, '..')
 const requiredFiles = [
   'README.md',
   'ARCHITECTURE.md',
+  '.gitmodules',
   'package.json',
   'pnpm-workspace.yaml',
   'turbo.json',
@@ -23,6 +24,12 @@ const requiredFiles = [
 for (const rel of requiredFiles) {
   assert.ok(existsSync(join(root, rel)), `Missing required file: ${rel}`)
 }
+
+const gitmodules = readFileSync(join(root, '.gitmodules'), 'utf8')
+assert.ok(gitmodules.includes('path = apps/master-docs'), 'Missing submodule path apps/master-docs')
+assert.ok(gitmodules.includes('tojin12341za/Master-.git'), 'Missing submodule URL for Master-')
+assert.ok(gitmodules.includes('path = apps/atom-io'), 'Missing submodule path apps/atom-io')
+assert.ok(gitmodules.includes('tojin12341za/atom.io.git'), 'Missing submodule URL for atom.io')
 
 const catalog = JSON.parse(readFileSync(join(__dirname, 'repositories.json'), 'utf8'))
 assert.equal(catalog.owner, 'tojin12341za')
@@ -42,4 +49,6 @@ assert.equal(domainSum, catalog.total_repositories, 'Domain counts must sum to t
 const pkg = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'))
 assert.equal(pkg.name, 'master-unified-hub')
 
-console.log(`Verification passed: ${catalog.total_repositories} unique repositories across ${catalog.domains.length} domains.`)
+console.log(
+  `Verification passed: ${catalog.total_repositories} unique repositories across ${catalog.domains.length} domains, 2 submodules verified.`,
+)

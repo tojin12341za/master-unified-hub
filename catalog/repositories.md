@@ -21,7 +21,7 @@ Total repositories indexed: **179**
 | Repository | Type | Language | Default Branch | Last Push | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [Master-](https://github.com/tojin12341za/Master-) | fork | — | `main` | 2026-12-26 | Documentation for The Graph |
-| [master-unified-hub](https://github.com/tojin12341za/master-unified-hub) | source | — | `main` | 2026-12-26 | Unified architecture hub, repository catalog, and integrated workspace documentation for tojin12341za |
+| [master-unified-hub](https://github.com/tojin12341za/master-unified-hub) | source | JavaScript | `main` | 2026-12-26 | Unified architecture hub, repository catalog, and integrated workspace documentation for tojin12341za |
 | [indexer](https://github.com/tojin12341za/indexer) | fork | — | `main` | 2026-04-19 | Graph Protocol indexer components and infrastructure |
 | [graph-tooling](https://github.com/tojin12341za/graph-tooling) | fork | — | `main` | 2026-04-18 | Monorepo for various tools used by subgraph developers. |
 | [contracts](https://github.com/tojin12341za/contracts) | fork | — | `main` | 2026-04-16 | Contracts repository for The Graph protocol |

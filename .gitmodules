@@ -1,0 +1,6 @@
+[submodule "apps/master-docs"]
+	path = apps/master-docs
+	url = https://github.com/tojin12341za/Master-.git
+[submodule "apps/atom-io"]
+	path = apps/atom-io
+	url = https://github.com/tojin12341za/atom.io.git
