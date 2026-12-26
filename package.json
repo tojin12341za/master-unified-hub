@@ -1,0 +1,12 @@
+{
+  "name": "master-unified-hub",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "packageManager": "pnpm@10.33.4",
+  "scripts": {
+    "catalog:sync": "node catalog/sync-catalog.mjs",
+    "verify": "node catalog/verify.mjs",
+    "test": "pnpm verify"
+  }
+}
